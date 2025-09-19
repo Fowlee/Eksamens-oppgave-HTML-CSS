@@ -1,0 +1,284 @@
+body {
+  margin: 0;
+  background-color: whitesmoke;
+  font-family: fahkwangFontLight;
+}
+@font-face {
+  font-family: fahkwangFontLight;
+  src: url(Fahkwang/Fahkwang-ExtraLight.ttf);
+}
+
+/*Nav bar coded by Sebastian*/
+*{
+  padding: 0;
+  margin: 0;
+}
+
+
+nav {
+  display: flex;
+  width: 100%;
+  background: #8c0e0f;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  z-index: 10;
+}
+
+.menuButton {
+  background-color: transparent;
+  border:none;
+  cursor: pointer;
+  color: #000;
+  font-size: 35px;
+  padding: 10px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdownContent {
+  display: none;
+  position: absolute;
+  background-color: #8c0e0f;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+.dropdownContent a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  font-family: fahkwangFontLight;
+  font-size: 18px;
+  display: block;
+}
+
+.dropdownContent a:hover {
+  background-color: #f1f1f1
+}
+
+.dropdown:hover .dropdownContent {
+  display: block;
+}
+
+#logo {
+  margin: 0 auto; 
+  width: 12%; 
+  height: auto; 
+  padding-right: 73px;
+  padding-bottom: 10px;
+}
+
+/*H1 and H2 style and position*/
+
+div h1 {
+  color: #DBA858;
+  position: relative;
+  text-align: center;
+  top: 175px;
+  z-index: 2;
+}
+
+div h2 {
+  color: #DBA858;
+  position: relative;
+  text-align: center;
+  top: 555px;
+  z-index: 2;
+}
+
+/*Framebox for image rack*/
+
+#framebox {
+  position: absolute;
+  top: 21.3%;
+  left: 5.4%;
+  width: 88.8%;
+  height: 62.5%;
+  background-color: #8c0e0f;
+  border-radius: 20px;
+  border: 2px solid #DBA858;
+}
+
+/*Golden frame corners*/
+
+.cornerRight {
+  position: absolute;
+  width: 200px;
+  top: 21%;
+  left: 5.4%;
+}
+
+.cornerLeft {
+  position: absolute;
+  width: 200px;
+  top: 61.5%;
+  left: 81%;
+  transform: rotate(180deg);
+}
+
+/*Image rack positioning*/
+
+#imagerack {
+  position: absolute;
+  display: flex;
+  top: 30%;
+  left: 10%;
+  width: 80%;
+  height: 35%;
+}
+
+/*Div container positioning for images*/
+
+#imagerack div {
+  text-align: center;
+  width: 20%;
+  height: 290px;
+  flex-direction: row-reverse;
+  transition: width 0.25s ease;
+}
+
+/*Images for image rack */
+
+#imagerack img {
+  max-width: 100%;
+  height: 120%;
+  object-fit: cover;
+  border-radius: 15px;
+}
+/*Imagerack hover effect*/
+#imagerack div:hover {
+  width: 400px;
+}
+
+/*Box under image rack, positioning and styling*/
+#box {
+  position: absolute;
+  top: 95%;
+  left: 10%;
+  width: 80%;
+  height: 72vh;
+  border: 2px solid #DBA858;
+  border-radius: 5px;
+  background-color: rgb(227, 227, 227);
+  box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.197);
+}
+
+/*Textbox positioning for text in box*/
+.textbox {
+  margin-top: 20px;
+  margin-left: 20px;
+  width: 50%;
+  height: 55vh;
+}
+
+.textbox h3 {
+  margin-bottom: 15px;
+}
+
+.textbox ul li {
+  margin-top: 10px;
+  list-style-type: none;
+}
+
+/*Map positioning and styling for box*/
+.map {
+  width: 400px;
+  position: relative;
+  left: 59%;
+  bottom: 360px;
+  transition: 0.25s;
+  border: 4px solid #083248;
+
+}
+
+/*Map hover effect*/
+.map:hover {
+  width: 520px;
+  bottom: 420px;
+  left: 55%;
+}
+
+/*Skyline image position and styling*/
+.skylineImage {
+  position: absolute;
+  width: 600px;
+  top: 173vh;
+  left: 29%;
+  opacity: 0.3;
+  z-index: 2;
+}
+
+/*Footer styling and positioning*/
+footer {
+  display: flex;
+  background-color: rgb(48, 48, 48);
+  color: whitesmoke;
+  padding: 10px;
+  position: relative;
+  bottom: 0;
+  top: 200vh;
+}
+
+/*Input hover effect*/
+input:hover{
+  cursor: pointer;
+  background-color: #083248;
+  color: white;
+  transition: 1s;
+}
+
+.footerText {
+  margin-left: 40px;
+}
+
+/*Contact form positioning*/
+.contactForm {
+  position: relative;
+  left: 35%;
+}
+
+.inputElement {
+  border-radius: 5px;
+  padding: 2px;
+  border-style: none;
+}
+
+
+
+.contactMessage {
+position: relative;
+width: 69.2%;
+padding: 20px;
+margin-top: 5px;
+left: 4%;
+border-style: none;
+border-radius: 10px;
+}
+
+/*Contact form button styling and positioning*/
+
+.contactForm a {
+  position: absolute;
+  left: 101%;
+  margin-right: 5px;
+  margin-left: 5px;
+  color: gray;
+  bottom: 5%; 
+  text-decoration: none;
+  padding: 3px;
+  background-color: whitesmoke;
+  border-radius: 5%;
+  transition: 0.25s;
+  cursor: pointer;
+}
+
+.contactForm a:hover {
+  transform: translateY(-0.2em);
+}
+

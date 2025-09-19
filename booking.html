@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,  initial-scale=1.0">
+    <title>Hotel rooms</title>
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+    <!-- Helles code -->
+        <!--The navigation bar is coded by Sebastian-->
+        <nav>
+            <div class="dropdown">
+            <a class="menuButton">&#9776;</a>
+            <div class="dropdownContent">
+                <a href="index.html">Home</a>
+                <a href="facilities.html">Facilities</a>
+                <a href="attractions.html">Attractions</a>
+                <a href="booking.html">Booking</a>
+            </div>
+            </div>
+            <img src="images/Vegas_Palace_final1.png" id="logo" alt="Vegas Palace Logo">
+          </nav>
+    <br><br><br><br><br>
+    <!--Input for check-in and -out date -->
+    <div id="bookingArea">
+        <label class="labels">Check-in: 
+            <input type="date" class="inputDates">
+        </label>
+        <!--Even though I set lang="en", the year will show as åååå as long as your computer is set to Norwegian-->
+        <label class="labels">Check-out: 
+            <input type="date" class="inputDates"> 
+        </label>
+        <label class="labels">Adults: 
+            <input type="number" class="inputDates" id="adultNumber">
+        </label>
+    </div>
+    <br>
+    <hr>
+    <br>
+    <!--The first room-->
+    <div class="roomImagesDiv">
+        <img class="hotelImages" src="images/luxary1.jpeg" alt="Luxary hotel room">
+        <img class="hotelImages" src="images/bathroom-img.jpeg" alt="Bathroom image">
+        <img class="hotelImages" src="images/viewroom1.jpeg" alt="Hotel view">
+    </div>
+    <br>
+    <div class="roomText">
+        <h3 class="roomHeaders">Superior double room</h3>
+        <br>
+        <!--The text is taken from Ceasars Palaces website-->
+        <p id="infoText1">The Superior Double Room features a modern interior<br>
+            with a warm neutral palette and a pop of golden <br>
+            yellow. The custom-upholstered headboard<br> 
+            incorporates mirrored panels,
+            while the stone<br> 
+            and glass bathroom features a double sink<br>
+            vanity and hand-held showerhead.
+            <ul class="fasilityList">
+                <li>No smoking</li>
+                <li>Free Internet</li>
+                <li>1 king size bed</li>
+            </ul>
+        </p> <!--When I validate the code this comes up as an error. It can't find the start element for this end tag-->
+        <p class="priceTags"><span>Price:</span> $ 535 per night</p> 
+    </div>
+        <a href="booking-confirmation.html" class="bookingButton" id="firstButton">Book!</a>
+    <hr>
+    <!--The second room -->
+    <div class="roomImagesDiv">
+        <img class="hotelImages" src="images/luxary2.jpeg" alt="Luxary hotel room">
+        <img class="hotelImages" src="images/second-bathroom.jpeg" alt="Bathroom image">
+        <img class="hotelImages" src="images/secondview.jpeg" alt="Hotel view">
+    </div>
+    <br>
+    <div class="roomText">
+        <h3 class="roomHeaders">Deluxe Queen Room</h3>
+        <br>
+        <!--The text is taken from Ceasars Palaces website-->
+        <p id="infoText2">One night here and you will realize that indulgence<br>
+            is not a privilege, it is a way of life.<br>
+            With 550 majestic square feet of enviable comforts,<br> 
+            the non-smoking Octavius Pool View room <br>
+            features two queen beds, a view of the<br>
+            garden and pool.
+                <ul class="fasilityList">
+                    <li>No smoking</li>
+                    <li>Free Internet</li>
+                    <li>2 queen size beds</li>
+                </ul>
+        </p> <!--When I validate the code this comes up as an error. It can't find the start element for this end tag-->
+        <p class="priceTags"><span>Price:</span> $ 610 per night</p> 
+    </div>
+        <a href="booking-confirmation.html" class="bookingButton" id="secondButton">Book!</a>
+    <hr>
+    <!--The third room -->
+    <div class="roomImagesDiv">
+        <img class="hotelImages" src="images/luxary3.jpeg" alt="Luxary hotel room">
+        <img class="hotelImages" src="images/thirdbathroom.jpeg" alt="Bathroom image">
+        <img class="hotelImages" src="images/thirdview.jpeg" alt="Hotel view">
+    </div>
+    <br>
+    <div class="roomText">
+        <h3 class="roomHeaders">Deluxe King Room</h3>
+        <br>
+        <!--The text is taken from Ceasars Palaces website-->
+        <p id="infoText3">One night here and you will realize that indulgence<br>
+            is not a privilege, it is a way of life.<br>
+            With 570 square feet of enviable comforts and luxary,<br> 
+            the non-smoking Octavius Pool and Garden View room <br>
+            features two king size beds, a view of the<br>
+            garden and pool.
+                <ul class="fasilityList">
+                    <li>No smoking</li>
+                    <li>Free Internet</li>
+                    <li>2 king size beds</li>
+                </ul>
+        </p> <!--When I validate these tags comes up as an error. The validator can't find the start element for this end tag, but i'ts there-->
+        <p class="priceTags"><span>Price:</span> $ 709 per night</p>
+    </div>
+        <a href="booking-confirmation.html" class="bookingButton" id="thirdButton">Book!</a>
+        
+    <footer> <!--Footer coded by Jonas -->
+        <div class="footerText">
+        <p>Contact Information:</p>
+        <p>Email: info@vegaspalacehotel.com</p>
+        <p>Phone: +1 (555) 123-4567</p>
+        <p>Address: 1234 Las Vegas Blvd, Las Vegas, NV</p>
+      </div>
+      <div class="contactForm">
+          <label for="name">Contact Us:</label>
+          <input type="text" placeholder="Full Name:" class="inputElement" name="name" id="name" required>
+          <label for="email">Email:</label>
+          <input type="email" placeholder="Email:" class="inputElement" id="email" name="email" required><br> 
+          <label for="message">Message:</label>
+          <input type="text" placeholder="Message:" class="contactMessage" name="message" id="message" required>
+          <a href="">Submit</a>
+      </div>
+      </footer>
+</body>
+</html>

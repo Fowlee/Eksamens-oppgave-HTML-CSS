@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Vegas Palace</title>
+  </head>
+  <body>
+    <!--Header created by Sebastian-->
+    <nav>
+      <div class="dropdown">
+        <a class="menuButton">&#9776;</a>
+          <div class="dropdownContent">
+            <a href="index.html">Home</a>
+            <a href="facilities.html">Facilities</a>
+            <a href="attractions.html">Attractions</a>
+            <a href="booking.html">Booking</a>
+          </div>
+      </div>
+      <img src="images/Vegas_Palace_final1.png" id="logo" alt="logo">
+    </nav>
+
+    <!--Main section that contains images with hover effect, links to other pages-->
+    <main>
+      <div><h1>Click on the images below to navigate!</h1></div>
+      <div id="framebox"></div>
+
+      <!-- This is one of the golden frame corner for the imagerack-->
+      <img src="images/frame.png" alt="Frame Corner" class="cornerRight" />
+
+      <div id="imagerack">
+        <div><a href="index.html"><img src="images/hotel.png" alt="Hotel Image" /></a></div>
+        <div>
+          <a href="facilities.html"><img src="images/coupleSpa.jpg" alt="Spa Image" /></a>
+        </div>
+        <div>
+          <a href="attractions.html"><img src="images/helicopter1.png" alt="Helicopter Image" /></a>
+        </div>
+        <div>
+          <a href="attractionsNight.html"><img src="images/attractions.png" alt="Vegas Image" /></a>
+        </div>
+        <div>
+          <a href="booking.html"><img src="images/luxary3.jpeg" alt="Suite Image" /></a>
+        </div>
+      </div>
+      <div>
+        <h2>Facilities &#160;&#160; - &#160;&#160; Attractions &#160;&#160; - 
+        &#160;&#160; Nightlife &#160;&#160; - &#160;&#160; Rooms</h2>
+      </div>
+
+      <!-- This is one of the golden frame corner for the imagerack -->
+      <img src="images/frame.png" alt="Frame Corner" class="cornerLeft" />
+
+      <!--Textbox for information about the hotel-->
+      <section id="box">
+        <div class="textbox">
+          <h3>
+            Welcome to Vegas Palace – Your Oasis in the Heart of Las Vegas!
+          </h3>
+
+          <ul>
+            <li>
+              Luxurious Accommodations: Indulge in elegantly appointed rooms and
+              suites with stunning views of the iconic Las Vegas Strip.
+            </li>
+            <li>
+              Culinary Delights: Savor gourmet cuisine and signature cocktails
+              at our world-class restaurants.
+            </li>
+            <li>
+              Relaxation and Recreation: Unwind at our spa, fitness center, and
+              pool.
+            </li>
+            <li>
+              Entertainment Extravaganza: Experience live shows and performances
+              by world-renowned acts.
+            </li>
+            <li>
+              Unmatched Location: Conveniently situated in the heart of the Las
+              Vegas Strip, with easy access to iconic landmarks and attractions.
+            </li>
+            <li>
+              Shopping Extravaganza: Explore luxury shopping at gigantic
+              stores.
+            </li>
+            <li>
+              Host Your Events with Style: Elevate business meetings and special
+              events with our meeting spaces.
+            </li>
+            <li>
+              Easy Booking Process: Visit our <a href="booking.html">booking site</a> for a seamless
+              booking experience and exclusive promotions.
+            </li>
+            <li>
+            Discover luxury and excitement at Vegas Palace – book
+            your escape to the ultimate Las Vegas experience today!
+          </li>
+          </ul>
+        </div>
+        
+        <!--Map for users-->
+        <img src="images/map.png" alt="Map Image" class="map" />
+
+      </section>
+    </main>
+
+    <img src="images/skyline.png" alt="Las Vegas Skyline" class="skylineImage">
+
+    <!--Footer with contact information and contact form-->
+    <footer>
+      <div class="footerText">
+        <p>Contact Information:</p>
+        <p>Email: info@vegaspalacehotel.com</p>
+        <p>Phone: +1 (555) 123-4567</p>
+        <p>Address: 1234 Las Vegas Blvd, Las Vegas, NV</p>
+    </div>
+    <div class="contactForm">
+        <label for="name">Contact Us:</label>
+        <input type="text" placeholder="Full Name:" class="inputElement" name="name" id="name" required>
+        <label for="email">Email:</label>
+        <input type="email" placeholder="Email:" class="inputElement" id="email" name="email" required><br> 
+        <label for="message">Message:</label>
+        <input type="text" placeholder="Message:" class="contactMessage" name="message" id="message" required>
+        <a href="">Submit</a>
+    </div>
+    </footer>
+  </body>
+</html>
